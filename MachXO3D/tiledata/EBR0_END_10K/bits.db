@@ -128,11 +128,19 @@ PDPW8KC -
 
 .fixed_conn E1_JF2 JDOA5_EBR
 
+.fixed_conn E1_JF3 JFF_EBR
+
+.fixed_conn E1_JF4 JAF_EBR
+
 .fixed_conn E1_JQ0 JDOB3_EBR
 
 .fixed_conn E1_JQ1 JDOB4_EBR
 
 .fixed_conn E1_JQ2 JDOB5_EBR
+
+.fixed_conn E1_JQ3 JEF_EBR
+
+.fixed_conn E1_JQ4 JAE_EBR
 
 .fixed_conn E2_JF0 JDOA6_EBR
 
@@ -198,10 +206,6 @@ PDPW8KC -
 
 .fixed_conn JADB9_EBR E1_JC0
 
-.fixed_conn JAE_EBR E1_JQ4
-
-.fixed_conn JAF_EBR E1_JF4
-
 .fixed_conn JCEA_EBR E1_JCE1
 
 .fixed_conn JCEB_EBR E2_JCE1
@@ -258,15 +262,11 @@ PDPW8KC -
 
 .fixed_conn JDIB8_EBR E2_JA4
 
-.fixed_conn JEF_EBR E1_JQ3
-
 .fixed_conn JF0 JDOA0_EBR
 
 .fixed_conn JF1 JDOA1_EBR
 
 .fixed_conn JF2 JDOA2_EBR
-
-.fixed_conn JFF_EBR E1_JF3
 
 .fixed_conn JOCEA_EBR JCE0
 
