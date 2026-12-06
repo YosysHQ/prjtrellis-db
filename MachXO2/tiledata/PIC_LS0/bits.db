@@ -3056,10 +3056,6 @@ PADDT -
 
 .fixed_conn G_PGB_PIO G_PG
 
-.fixed_conn G_VPTX0300 G_CLKO3B_DCC
-
-.fixed_conn G_VPTX0700 G_CLKO7B_DCC
-
 .fixed_conn H01E0001 WESTKEEP
 
 .fixed_conn H01E0101 WESTKEEP

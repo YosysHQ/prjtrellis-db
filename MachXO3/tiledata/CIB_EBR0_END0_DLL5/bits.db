@@ -2681,11 +2681,7 @@ PLUS !F8B6
 
 .fixed_conn D_VPTX0300 G_CLKO3B_DCC
 
-.fixed_conn D_VPTX0300 G_CLKO3T_DCC
-
 .fixed_conn D_VPTX0700 G_CLKO7B_DCC
-
-.fixed_conn D_VPTX0700 G_CLKO7T_DCC
 
 .fixed_conn G_CLKI3B_DCC G_HPSX0300
 

@@ -2681,14 +2681,6 @@ PLUS !F8B6
 
 
 # Fixed Connections
-.fixed_conn D_VPTX0100 G_CLKO1B_DCC
-
-.fixed_conn D_VPTX0100 G_CLKO1T_DCC
-
-.fixed_conn D_VPTX0500 G_CLKO5B_DCC
-
-.fixed_conn D_VPTX0500 G_CLKO5T_DCC
-
 .fixed_conn G_CLKI1B_DCC G_HPSX0100
 
 .fixed_conn G_CLKI1T_DCC G_HPSX0100

@@ -2629,11 +2629,7 @@ INV F25B11
 # Fixed Connections
 .fixed_conn D_VPTX0300 G_CLKO3B_DCC
 
-.fixed_conn D_VPTX0300 G_CLKO3T_DCC
-
 .fixed_conn D_VPTX0700 G_CLKO7B_DCC
-
-.fixed_conn D_VPTX0700 G_CLKO7T_DCC
 
 .fixed_conn G_CLKI3B_DCC G_HPSX0300
 
@@ -2651,11 +2647,7 @@ INV F25B11
 
 .fixed_conn G_HSBX0701 G_HSBX0400
 
-.fixed_conn U_VPTX0300 G_CLKO3B_DCC
-
 .fixed_conn U_VPTX0300 G_CLKO3T_DCC
-
-.fixed_conn U_VPTX0700 G_CLKO7B_DCC
 
 .fixed_conn U_VPTX0700 G_CLKO7T_DCC
 

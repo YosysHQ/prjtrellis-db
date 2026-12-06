@@ -2695,11 +2695,7 @@ PLUS !F2B8
 
 .fixed_conn G_HSBX0501 G_HSBX0600
 
-.fixed_conn U_VPTX0300 G_CLKO3B_DCC
-
 .fixed_conn U_VPTX0300 G_CLKO3T_DCC
-
-.fixed_conn U_VPTX0700 G_CLKO7B_DCC
 
 .fixed_conn U_VPTX0700 G_CLKO7T_DCC
 

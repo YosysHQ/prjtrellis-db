@@ -3364,10 +3364,6 @@ LATCH F28B47
 
 .fixed_conn G_HSBX0701 G_HSBX0400
 
-.fixed_conn G_VPTX0000 G_CLKO0T_DCC
-
-.fixed_conn G_VPTX0400 G_CLKO4T_DCC
-
 .fixed_conn HF0W0000 F0
 
 .fixed_conn HF1W0000 F1
